@@ -32,7 +32,7 @@ export function LoginPage() {
           <div className="p-3 bg-indigo-500/10 rounded-2xl ring-1 ring-indigo-500/20 mb-4">
             <Shield className="text-indigo-400" size={32} />
           </div>
-          <h1 className="text-2xl font-bold text-white">OpenVPN Manager</h1>
+          <h1 className="text-2xl font-bold text-white">FishVPN Manager</h1>
           <p className="text-gray-500 text-sm mt-1">Sign in with your Google account</p>
         </div>
 

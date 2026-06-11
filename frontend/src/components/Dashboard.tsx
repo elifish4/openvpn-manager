@@ -55,7 +55,7 @@ export function Dashboard() {
               <Shield className="text-indigo-400" size={28} />
             </div>
             <div>
-              <h1 className="text-3xl font-bold text-white tracking-tight">OpenVPN Manager</h1>
+              <h1 className="text-3xl font-bold text-white tracking-tight">FishVPN Manager</h1>
               <p className="text-gray-400 text-sm mt-0.5">Manage your VPN servers and client configurations</p>
             </div>
           </div>
